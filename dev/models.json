@@ -1,0 +1,29 @@
+{
+  "blog_post": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "min_length": 3,
+      "max_length": 100
+    },
+    "author_id": {
+      "type": "integer",
+      "required": true
+    },
+    "tags": {
+      "type": "list[string]",
+      "required": false
+    }
+  },
+  "author_profile": {
+    "full_name": {
+      "type": "string",
+      "required": true
+    },
+    "biography": {
+      "type": "string",
+      "required": true,
+      "max_length": 500
+    }
+  }
+}
